@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3783-mirror-distance-of-an-integer](https://github.com/hetbarasara-maker/Leetcode/tree/master/3783-mirror-distance-of-an-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/hetbarasara-maker/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/hetbarasara-maker/Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/hetbarasara-maker/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/hetbarasara-maker/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/hetbarasara-maker/Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Counting
 |  |
 | ------- |
@@ -495,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/hetbarasara-maker/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/hetbarasara-maker/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3546-equal-sum-grid-partition-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/3546-equal-sum-grid-partition-i) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/hetbarasara-maker/Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Queue
 |  |
 | ------- |
@@ -597,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/hetbarasara-maker/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/hetbarasara-maker/Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Timsort
 |  |
 | ------- |
