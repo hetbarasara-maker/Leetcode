@@ -351,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/hetbarasara-maker/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/hetbarasara-maker/Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
+| [4020-elevator-requests-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/4020-elevator-requests-i) |
 ## Counting
 |  |
 | ------- |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/hetbarasara-maker/Leetcode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/hetbarasara-maker/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/hetbarasara-maker/Leetcode/tree/master/3701-compute-alternating-sum) |
+| [4020-elevator-requests-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/4020-elevator-requests-i) |
 ## Stack
 |  |
 | ------- |
