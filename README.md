@@ -313,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1052-grumpy-bookstore-owner](https://github.com/hetbarasara-maker/Leetcode/tree/master/1052-grumpy-bookstore-owner) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/hetbarasara-maker/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1267-count-servers-that-communicate](https://github.com/hetbarasara-maker/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/hetbarasara-maker/Leetcode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/hetbarasara-maker/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/hetbarasara-maker/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hetbarasara-maker/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
