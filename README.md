@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/hetbarasara-maker/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/hetbarasara-maker/Leetcode/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/hetbarasara-maker/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/hetbarasara-maker/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/hetbarasara-maker/Leetcode/tree/master/0326-power-of-three) |
 | [0343-integer-break](https://github.com/hetbarasara-maker/Leetcode/tree/master/0343-integer-break) |
 | [0441-arranging-coins](https://github.com/hetbarasara-maker/Leetcode/tree/master/0441-arranging-coins) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/hetbarasara-maker/Leetcode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/hetbarasara-maker/Leetcode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
