@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3894-traffic-signal-color](https://github.com/hetbarasara-maker/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/hetbarasara-maker/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 | [4006-count-valid-prefixes](https://github.com/hetbarasara-maker/Leetcode/tree/master/4006-count-valid-prefixes) |
+| [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Math
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3894-traffic-signal-color](https://github.com/hetbarasara-maker/Leetcode/tree/master/3894-traffic-signal-color) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/hetbarasara-maker/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/hetbarasara-maker/Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
+| [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -572,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/hetbarasara-maker/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3546-equal-sum-grid-partition-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/3546-equal-sum-grid-partition-i) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/hetbarasara-maker/Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
+| [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/hetbarasara-maker/Leetcode/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Queue
 |  |
 | ------- |
